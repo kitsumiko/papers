@@ -40,6 +40,9 @@
 11. [Farther the Shift, Sparser the Representation: Analyzing OOD Mechanisms in LLMs](https://arxiv.org/abs/2603.03415) (Jin et al., 2026)
     - *Why*: **Sparsity as an adaptive OOD mechanism** - reveals that LLM last hidden states become substantially sparser as input difficulty increases (harder reasoning, longer contexts, more answer choices); demonstrates this is not incidental but an adaptive strategy for stabilizing reasoning under distribution shift; leverages the insight to design Sparsity-Guided Curriculum In-Context Learning (SG-ICL) for improved few-shot performance
 
+12. [Interpretable weight-space programming builds transparent transformers and brain encoding models](https://arxiv.org/abs/2611.18114) (Mehta et al., 2026)
+    - *Why*: **Interpretable by construction, not post hoc** - an LLM agent writes a model's weights and features directly in code with no gradient training, iterating on hypotheses like a scientist and using LLM audits to check readability; builds compact transformers for arithmetic and sentiment tasks and brain encoding models for vision, language, and audition that beat interpretable baselines in visual cortex and expose a confound in language fMRI data.
+
 ## Model Evaluation & Robustness
 **Goal**: Properly evaluate and benchmark models
 
