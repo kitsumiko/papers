@@ -76,6 +76,9 @@
 7. [LittleBit: Ultra Low-Bit Quantization via Latent Factorization](https://arxiv.org/abs/2506.13771) (Lee et al., 2025)
    - *Why*: **Sub-1-bit quantization via binarized low-rank factors** - factorizes weights into latent matrices, binarizes the factors, and compensates with learned row, column, and latent-dimension scales (Dual-SVID initialization plus residual compensation); reaches ~0.1 bits per weight, putting Llama2-13B under 0.9 GB, and shows where compression goes beyond the 1.58-bit BitNet regime.
 
+8. [NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models](https://arxiv.org/abs/2602.06694) (Chong et al., 2026)
+   - *Why*: **Sub-1-bit quantization without retraining** - casts post-training quantization as low-rank binary factorization, initializing binary matrices and scales with an ADMM solver and then tuning them by block and model reconstruction; compresses Llama2-70B by 25.8x in 13 hours on a single H100 so it runs on a consumer 8 GB GPU, the post-training counterpart to LittleBit's quantization-aware training.
+
 ---
 
 **Related**: [Foundations](foundations.md) | [Attention](attention.md) | [Retrieval](retrieval.md)
