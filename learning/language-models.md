@@ -73,6 +73,9 @@
 6. [DSpark: Confidence-Scheduled Speculative Decoding with Semi-Autoregressive Generation](https://arxiv.org/abs/2607.05147) (Cheng et al., 2026)
    - *Why*: **Load-aware speculative decoding** - couples a parallel drafter with a lightweight sequential module (semi-autoregressive) to add intra-block dependencies and slow acceptance decay, then confidence-schedules verification length per request; deployed in DeepSeek-V4 serving, it lifts per-user generation speed 60–85% at matched throughput.
 
+7. [LittleBit: Ultra Low-Bit Quantization via Latent Factorization](https://arxiv.org/abs/2506.13771) (Lee et al., 2025)
+   - *Why*: **Sub-1-bit quantization via binarized low-rank factors** - factorizes weights into latent matrices, binarizes the factors, and compensates with learned row, column, and latent-dimension scales (Dual-SVID initialization plus residual compensation); reaches ~0.1 bits per weight, putting Llama2-13B under 0.9 GB, and shows where compression goes beyond the 1.58-bit BitNet regime.
+
 ---
 
 **Related**: [Foundations](foundations.md) | [Attention](attention.md) | [Retrieval](retrieval.md)

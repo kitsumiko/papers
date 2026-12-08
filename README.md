@@ -2,7 +2,7 @@
 
 > A curated, pedagogically-organized collection of essential research papers spanning the landscape of artificial intelligence and machine learning — from the field's origins to the current frontier.
 
-[![Papers](https://img.shields.io/badge/papers-323-blue.svg)](by-date.md)
+[![Papers](https://img.shields.io/badge/papers-324-blue.svg)](by-date.md)
 [![Learning Path](https://img.shields.io/badge/learning-16_areas-green.svg)](learning-path.md)
 [![Glossary](https://img.shields.io/badge/glossary-161_terms-purple.svg)](learning/glossary.md)
 
@@ -12,7 +12,7 @@
 
 ## 🎯 The Collection
 
-This repository is a reading curriculum: **323 carefully selected research papers and policy documents**, each with a short note on why it matters. There are three ways in:
+This repository is a reading curriculum: **324 carefully selected research papers and policy documents**, each with a short note on why it matters. There are three ways in:
 
 1. **📚 [Learn by area](learning-path.md)** - 15 topic areas from the field's historical roots to the current frontier, plus curated tracks by goal
 2. **📅 [Browse by date](by-date.md)** - Every paper on one chronological timeline (1936-2026)
@@ -41,7 +41,7 @@ Every paper lives in exactly one area page, with a short "why it matters" note. 
 |------|:------:|---------------|
 | 🏺&nbsp;**[Classics](learning/classics.md)** | 29 | Computation&nbsp;&&nbsp;the&nbsp;First&nbsp;Neurons · Perceptrons&nbsp;&&nbsp;the&nbsp;First&nbsp;Winter · Backprop's&nbsp;Prehistory&nbsp;&&nbsp;Associative&nbsp;Memory · Attractors&nbsp;&&nbsp;Self&#8209;Organization · The&nbsp;Connectionist&nbsp;Revival · Limits,&nbsp;Winter,&nbsp;and&nbsp;the&nbsp;Way&nbsp;Out · Guides&nbsp;&&nbsp;Retrospectives |
 | 🏗️&nbsp;**[Foundations](learning/foundations.md)** | 25 | Deep&nbsp;Learning&nbsp;Basics · Word&nbsp;Embeddings&nbsp;&&nbsp;Representations · Sequence&nbsp;Models · Generative&nbsp;Models · Tokenization&nbsp;&&nbsp;Subword&nbsp;Models |
-| 🤖&nbsp;**[Language&nbsp;Models](learning/language-models.md)** | 20 | LLM&nbsp;Foundations · Training&nbsp;at&nbsp;Scale · Memory&nbsp;&&nbsp;Efficiency&nbsp;Optimizations |
+| 🤖&nbsp;**[Language&nbsp;Models](learning/language-models.md)** | 21 | LLM&nbsp;Foundations · Training&nbsp;at&nbsp;Scale · Memory&nbsp;&&nbsp;Efficiency&nbsp;Optimizations |
 | ⚡&nbsp;**[Attention](learning/attention.md)** | 11 | Efficient&nbsp;Attention · Long&nbsp;Context&nbsp;&&nbsp;Compression |
 | 🔍&nbsp;**[Retrieval&nbsp;&&nbsp;RAG](learning/retrieval.md)** | 11 | Retrieval&#8209;Augmented&nbsp;Generation&nbsp;(RAG) · Federated&nbsp;&&nbsp;Distributed&nbsp;Learning |
 | 🧠&nbsp;**[Reasoning&nbsp;&&nbsp;Agents](learning/reasoning.md)** | 25 | Teaching&nbsp;Models&nbsp;to&nbsp;Reason · Agentic&nbsp;Systems |
@@ -57,7 +57,7 @@ Every paper lives in exactly one area page, with a short "why it matters" note. 
 | 📜&nbsp;**[Policy&nbsp;&&nbsp;Governance](learning/policy.md)** | 82 | Financial&nbsp;Services&nbsp;&&nbsp;Model&nbsp;Risk&nbsp;Management · Data&nbsp;Protection&nbsp;&&nbsp;Privacy&nbsp;Law · AI&#8209;Specific&nbsp;Legislation&nbsp;&&nbsp;Executive&nbsp;Action · Risk&nbsp;Management&nbsp;Frameworks&nbsp;&&nbsp;Standards · Sector&#8209;Specific&nbsp;AI&nbsp;Guidance · Dual&#8209;Use&nbsp;AI&nbsp;&&nbsp;National&nbsp;Security · Responsible&nbsp;AI&nbsp;&&nbsp;Industry&nbsp;Best&nbsp;Practices · Governance&nbsp;Research |
 <!-- COVERAGE:END -->
 
-**Total**: 323 papers across 16 areas (including 76 policy documents & frameworks)
+**Total**: 324 papers across 16 areas (including 76 policy documents & frameworks)
 
 ---
 

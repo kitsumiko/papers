@@ -126,6 +126,7 @@
 - [AlphaGo Moment for Model Architecture Discovery](https://arxiv.org/pdf/2507.18074) (2025) — [Advanced](learning/advanced.md)
 
 ### 2025.06
+- [LittleBit: Ultra Low-Bit Quantization via Latent Factorization](https://arxiv.org/abs/2506.13771) (Lee et al., 2025) — [Language Models](learning/language-models.md)
 - 📄 [Act on the Promotion of Research, Development and Utilization of AI-Related Technologies (Act No. 53 of 2025) and AI Basic Plan](https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html) (Japan, promulgated June 4, 2025) — [Policy & Governance](learning/policy.md)
 - 📄 [Texas HB 149: Responsible Artificial Intelligence Governance Act (TRAIGA)](https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149) (Texas, signed June 22, 2025) — [Policy & Governance](learning/policy.md)
 - [Artificial Intelligent Disobedience: Rethinking the Agency of Our Artificial Teammates](https://arxiv.org/abs/2506.22276) (Mirsky, 2025) — [Reasoning & Agents](learning/reasoning.md)
@@ -655,7 +656,7 @@
 
 ---
 
-**Total Papers in Learning Path**: 323 papers
+**Total Papers in Learning Path**: 324 papers
 **Paywalled Papers**: 10 (marked with 🔒)
   - 🔒 [High-dimensional on-chip dataflow sensing and routing using spatial photonic networks](https://www.nature.com/articles/s41566-023-01272-3.pdf)
   - 🔒 [Cognitive Offloading](https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(16)30098-5)
