@@ -5,6 +5,7 @@
 ## 2026
 
 ### 2026.11
+- [Interpretable weight-space programming builds transparent transformers and brain encoding models](https://arxiv.org/abs/2611.18114) (Mehta et al., 2026) — [Interpretability](learning/interpretability.md)
 - [Classical Energies Learn to Reason 1,000x Faster than Looped Models](https://arxiv.org/abs/2611.17309) (Hoover et al., 2026) — [Optimization](learning/optimization.md)
 
 ### 2026.10
@@ -656,7 +657,7 @@
 
 ---
 
-**Total Papers in Learning Path**: 324 papers
+**Total Papers in Learning Path**: 325 papers
 **Paywalled Papers**: 10 (marked with 🔒)
   - 🔒 [High-dimensional on-chip dataflow sensing and routing using spatial photonic networks](https://www.nature.com/articles/s41566-023-01272-3.pdf)
   - 🔒 [Cognitive Offloading](https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(16)30098-5)
