@@ -61,6 +61,7 @@
 - [Farther the Shift, Sparser the Representation: Analyzing OOD Mechanisms in LLMs](https://arxiv.org/abs/2603.03415) (Jin et al., 2026) — [Interpretability](learning/interpretability.md)
 
 ### 2026.02
+- [NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models](https://arxiv.org/abs/2602.06694) (Chong et al., 2026) — [Language Models](learning/language-models.md)
 - 📄 [Anthropic Responsible Scaling Policy, Version 3](https://www.anthropic.com/rsp-updates) (Anthropic, v3.0 effective February 24, 2026) — [Policy & Governance](learning/policy.md)
 - 📄 [International AI Safety Report 2026](https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026) (Bengio et al., February 3, 2026) — [Policy & Governance](learning/policy.md)
 - [Agents of Chaos](https://arxiv.org/abs/2602.20021) (Shapira et al., 2026) — [Safety & Security](learning/safety.md)
@@ -657,7 +658,7 @@
 
 ---
 
-**Total Papers in Learning Path**: 325 papers
+**Total Papers in Learning Path**: 326 papers
 **Paywalled Papers**: 10 (marked with 🔒)
   - 🔒 [High-dimensional on-chip dataflow sensing and routing using spatial photonic networks](https://www.nature.com/articles/s41566-023-01272-3.pdf)
   - 🔒 [Cognitive Offloading](https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(16)30098-5)
