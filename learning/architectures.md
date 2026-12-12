@@ -52,6 +52,9 @@
 15. [Anomaly Detection in Dynamic Graphs via Transformer](https://arxiv.org/abs/2106.09876) (Liu et al., 2021)
     - *Why*: **Transformers for evolving graph streams** - TADDY builds a node encoding that captures each node's structural and temporal roles in a dynamic graph, then learns coupled spatial-temporal patterns with a dynamic graph transformer; outperforms prior deep anomaly detectors by a large margin on six real-world datasets and shows how transformers extend to unattributed, time-evolving graph data
 
+16. [Next-Concept Modeling: Fast, Parallel Coarse-to-Fine Text Generation](https://arxiv.org/abs/2610.14162) (Kumbong et al., 2026)
+    - *Why*: **Coarse-to-fine alternative to autoregressive and diffusion text generation** - encodes text into hierarchical discrete codes with a multiscale residual VQ-VAE, then has a transformer generate one level at a time while predicting all codes within a level in parallel; reports speedups over the strongest diffusion language model baseline on LM1B, OpenWebText, and XSum, and beats autoregressive and diffusion baselines on Sudoku
+
 ## Theoretical Foundations
 **Goal**: Understand the mathematical foundations
 
