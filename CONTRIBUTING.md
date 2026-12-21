@@ -29,7 +29,6 @@ The repo validates itself — all machinery lives in the repo, nothing external:
   ```
 
 - **Git pre-commit hook** (`githooks/pre-commit`): every commit is blocked until the validator passes. Activation is automatic — the validator sets `git config core.hooksPath githooks` on any run, so a fresh clone converges on its own. Escape hatch: `git commit --no-verify`.
-- **Claude Code hooks** (`.claude/settings.json`, tracked): after any edit to an index file, and before an agent finishes, the validator runs and feeds failures back to the agent. Hook config is snapshotted at session start — a new session picks up changes.
 
 **Never hand-edit counts.** The README badges, the per-area table numbers, the totals, the Coverage-by-Topic block, and the `by-date.md` footer stats are all derived. Run `python3 scripts/validate.py --fix` instead.
 
