@@ -79,6 +79,9 @@
 8. [NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models](https://arxiv.org/abs/2602.06694) (Chong et al., 2026)
    - *Why*: **Sub-1-bit quantization without retraining** - casts post-training quantization as low-rank binary factorization, initializing binary matrices and scales with an ADMM solver and then tuning them by block and model reconstruction; compresses Llama2-70B by 25.8x in 13 hours on a single H100 so it runs on a consumer 8 GB GPU, the post-training counterpart to LittleBit's quantization-aware training.
 
+9. [Faster and Memory-Efficient Training of Sequential Recommendation Models for Large Catalogs](https://arxiv.org/abs/2509.09682) (Zhelnin et al., 2025)
+   - *Why*: **GPU-efficient sampled cross-entropy** - CCE- cuts training memory by more than 10x and speeds training up to 2x for transformer recommenders; shows that scaling negative samples and batch size together beats maximizing either alone.
+
 ---
 
 **Related**: [Foundations](foundations.md) | [Attention](attention.md) | [Retrieval](retrieval.md)
