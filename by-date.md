@@ -109,6 +109,7 @@
 - [Less is More: Recursive Reasoning with Tiny Networks](https://arxiv.org/pdf/2510.04871) (2025) — [Reasoning & Agents](learning/reasoning.md)
 
 ### 2025.09
+- [Faster and Memory-Efficient Training of Sequential Recommendation Models for Large Catalogs](https://arxiv.org/abs/2509.09682) (Zhelnin et al., 2025) — [Language Models](learning/language-models.md)
 - 📄 [Law No. 132 of 23 September 2025: Provisions and Delegations on Artificial Intelligence](https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-09-23;132) (Italy, September 23, 2025) — [Policy & Governance](learning/policy.md)
 - 📄 [California SB 53: Transparency in Frontier Artificial Intelligence Act](https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB53) (California, signed September 29, 2025) — [Policy & Governance](learning/policy.md)
 - [A Formal Comparison Between Chain of Thought and Latent Thought](https://arxiv.org/abs/2509.25239) (Xu et al., 2025) — [Reasoning & Agents](learning/reasoning.md)
@@ -659,7 +660,7 @@
 
 ---
 
-**Total Papers in Learning Path**: 327 papers
+**Total Papers in Learning Path**: 328 papers
 **Paywalled Papers**: 10 (marked with 🔒)
   - 🔒 [High-dimensional on-chip dataflow sensing and routing using spatial photonic networks](https://www.nature.com/articles/s41566-023-01272-3.pdf)
   - 🔒 [Cognitive Offloading](https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(16)30098-5)
