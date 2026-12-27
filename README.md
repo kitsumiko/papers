@@ -1,6 +1,6 @@
-# AI/ML Research Papers Collection
+# <img src="./brand/open-book.svg" width="48" height="48" align="middle" alt="" /> My AI and ML reading list
 
-> A curated, pedagogically-organized collection of essential research papers spanning the landscape of artificial intelligence and machine learning — from the field's origins to the current frontier.
+I keep this list so I can find papers I’ve read when I want to refer back to them. If you’re reading along, the learning paths suggest where to start and what to read next.
 
 [![Papers](https://img.shields.io/badge/papers-328-blue.svg)](by-date.md)
 [![Learning Path](https://img.shields.io/badge/learning-16_areas-green.svg)](learning-path.md)
